@@ -5,7 +5,7 @@ Vysual is a small embeddable code editor base inspired by Monaco's `create(conta
 ## Init Project
 
 ```bash
-npm install vysual-editor
+npm init -y
 ```
 
 ## Install
