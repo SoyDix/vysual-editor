@@ -14,6 +14,7 @@
   "exports": {
     ".": {
       "types": "./types/index.d.ts",
+      "import": "./src/index.js",
       "default": "./src/index.js"
     },
     "./style.css": "./src/vysual.css"
@@ -22,8 +23,7 @@
   "types": "./types/index.d.ts",
   "files": [
     "src",
-    "types",
-    "README.md"
+    "types"
   ],
   "scripts": {
     "demo": "node ./scripts/serve.mjs 4173",
