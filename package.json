@@ -1,0 +1,32 @@
+{
+  "name": "vysual-editor",
+  "version": "0.1.0",
+  "description": "Vysual is a lightweight embeddable code editor base for IDEs and tools.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "editor",
+    "code-editor",
+    "ide",
+    "embeddable",
+    "vysual"
+  ],
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./style.css": "./src/vysual.css"
+  },
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "README.md"
+  ],
+  "scripts": {
+    "demo": "node ./scripts/serve.mjs 4173",
+    "test": "node ./scripts/smoke.mjs"
+  }
+}
