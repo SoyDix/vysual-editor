@@ -2,6 +2,12 @@
 
 Vysual is a small embeddable code editor base inspired by Monaco's `create(container, options)` shape and CodeMirror's modular state/view approach. It is intentionally dependency-free for the first version, so it can be dropped into a browser, Electron app, IDE shell, or custom tool without a build step.
 
+## Init Project
+
+```bash
+npm install vysual-editor
+```
+
 ## Install
 
 ```bash
